@@ -22,6 +22,8 @@ export const Route = createFileRoute("/technology")({
         name: "description",
         content: "Explore OM Solutions dual-fuel technology, fuel systems, benefits, considerations and comparisons.",
       },
+      { property: "og:url", content: "https://omsolns.com/technology" },
     ],
+    links: [{ rel: "canonical", href: "https://omsolns.com/technology" }],
   }),
 });

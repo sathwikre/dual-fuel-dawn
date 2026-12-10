@@ -23,7 +23,9 @@ export const Route = createFileRoute("/regulations")({
         content:
           "Browse available state pollution-control notifications and DG-set emission guidance from OM Solutions.",
       },
+      { property: "og:url", content: "https://omsolns.com/regulations" },
     ],
+    links: [{ rel: "canonical", href: "https://omsolns.com/regulations" }],
   }),
 });
 

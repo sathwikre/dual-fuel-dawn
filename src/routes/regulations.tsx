@@ -42,7 +42,7 @@ export const STATE_REGULATIONS = [
     state: "MAHARASHTRA",
     description: "Requires DG sets up to 800 kW (1000 kVA) to achieve ≥70% PM reduction via RECDs or dual-fuel gas conversion.",
     image: "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=800&q=80",
-    orderUrl: "/documents/regulations/Maharashtra - Year-2023_DG-Set-Circular-02-06-2023.pdf",
+    orderUrl: "/documents/regulations/latest MPCB DG Set Circular 2026.pdf",
   },
   {
     id: "gujarat",

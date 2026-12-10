@@ -136,7 +136,7 @@ import {
 import logoImage from "@/assets/aircompressor/logo.png";
 import founderImage from "@/assets/img-006.jpg";
 import schematicImage from "@/assets/duelfule.png";
-import primaryDualFuelKitImage from "@/assets/duel fuel.jpeg";
+import primaryDualFuelKitImage from "@/assets/duel fuel.png";
 import systemImage from "@/assets/gg.jpeg";
 import gasHandlingImage from "@/assets/GAS handling system.jpeg";
 import exhaustTemperatureSensorsImage from "@/assets/Exhaust Temperature Sensors.jpeg";

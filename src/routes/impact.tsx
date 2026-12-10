@@ -5,7 +5,16 @@ import { Activity, Building2, Clock3, Fuel, IndianRupee, Leaf, MapPin, Pause, Po
 import { SiteHeader } from "@/components/SiteHeader";
 import indiaMapImage from "@/assets/Marine Propulsion/image.png";
 
-export const Route = createFileRoute("/impact")({ component: ImpactPage });
+export const Route = createFileRoute("/impact")({
+  component: ImpactPage,
+  head: () => ({
+    meta: [
+      { title: "Impact | OM Solutions" },
+      { property: "og:url", content: "https://omsolns.com/impact" },
+    ],
+    links: [{ rel: "canonical", href: "https://omsolns.com/impact" }],
+  }),
+});
 
 // All figures are demonstration data. Replace this object with validated telemetry when available.
 const demo = {

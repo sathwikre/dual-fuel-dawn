@@ -265,6 +265,32 @@ import aircomp7 from "@/assets/aircompressor/air.jpeg";
 import marine1 from "@/assets/Marine Propulsion/1.png";
 import marine2 from "@/assets/Marine Propulsion/2.png";
 
+const SITE_URL = "https://omsolns.com/";
+const shareImageUrl = new URL(primaryDualFuelKitImage, SITE_URL).href;
+
+const businessJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  name: "OM Solutions",
+  url: SITE_URL,
+  logo: new URL(logoImage, SITE_URL).href,
+  image: shareImageUrl,
+  description:
+    "Dual-fuel and alternate-fuel conversion solutions for diesel engines, generators, marine applications, trucks, buses, tractors, earth movers and industrial applications.",
+  email: "support@omsolns.com",
+  telephone: "+91-7387591083",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "29A, Sairam Park, Near Cipla Foundation, Warje",
+    addressLocality: "Pune",
+    addressRegion: "Maharashtra",
+    postalCode: "411058",
+    addressCountry: "IN",
+  },
+  areaServed: "IN",
+  sameAs: ["https://www.linkedin.com/company/omsolns18/"],
+};
+
 export const Route = createFileRoute("/")({
   component: OmSolutionsHome,
   head: () => ({
@@ -281,10 +307,14 @@ export const Route = createFileRoute("/")({
         content: "Smarter power, lower fuel cost and cleaner performance through dual-fuel conversion solutions.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: SITE_URL },
+      { property: "og:image", content: shareImageUrl },
+      { property: "og:site_name", content: "OM Solutions" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: shareImageUrl },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: SITE_URL }],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(businessJsonLd) }],
   }),
 });
 

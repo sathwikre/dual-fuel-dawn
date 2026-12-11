@@ -1886,10 +1886,13 @@ Message: ${message}`;
                 </div>
               </section>
 
-              <section aria-labelledby="recd-challenges-title" className="border-b border-border bg-background">
+              <section aria-labelledby="recd-challenges-title" className="hidden border-b border-border bg-background">
                 <div className="mx-auto max-w-[1440px] px-5 py-16 lg:px-10 lg:py-20">
+                  <div className="mb-8">
+                    <SectionLabel index="OM / 08" accent>RECD Challenges</SectionLabel>
+                    <h2 id="recd-challenges-title" className="mt-4 text-5xl font-extrabold tracking-tight lg:text-6xl">Consequences of RECD Usage &amp; Why a Dual Fuel Kit is a Better Choice</h2>
+                  </div>
                   <div className="rounded-3xl bg-white p-5 text-slate-900 shadow-xl sm:p-8">
-                    <h2 id="recd-challenges-title" className="text-2xl font-extrabold leading-tight sm:text-3xl">Consequences of RECD Usage &amp; Why a Dual Fuel Kit is a Better Choice</h2>
                     <p className="mt-5 inline-flex rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold">RECD (Retrofit Emission Control Device) Challenges</p>
                     <div className="mt-6 grid gap-4 lg:grid-cols-3">
                       <article className="rounded-2xl border border-slate-200 p-5 sm:p-6"><h3 className="text-lg font-extrabold">Engine &amp; Mechanical Stress</h3><ul className="mt-4 list-disc space-y-2 pl-5 text-sm"><li>Higher engine backpressure</li><li>Higher engine exhaust temperature</li><li>Turbo &amp; exhaust valve failure risks</li><li>Lower thermal efficiency</li></ul></article>
@@ -1942,6 +1945,23 @@ Message: ${message}`;
                         </button>
                       );
                     })}
+                  </div>
+                </div>
+              </section>
+
+              <section aria-labelledby="recd-challenges-title-after" className="border-b border-white/10 bg-[#0b2a1e] text-white">
+                <div className="mx-auto max-w-[1440px] px-5 py-16 lg:px-10 lg:py-20">
+                  <div className="mb-8">
+                    <SectionLabel index="OM / 08" accent>RECD Challenges</SectionLabel>
+                    <h2 id="recd-challenges-title-after" className="mt-4 text-5xl font-extrabold tracking-tight lg:text-6xl">Consequences of RECD Usage &amp; Why a Dual Fuel Kit is a Better Choice</h2>
+                  </div>
+                  <div className="rounded-3xl border border-white/10 bg-white/[.06] p-5 shadow-xl sm:p-8">
+                    <p className="mt-5 inline-flex rounded-full bg-[#b6ff72] px-4 py-2 text-sm font-bold text-[#0b2a1e]">RECD (Retrofit Emission Control Device) Challenges</p>
+                    <div className="mt-6 grid gap-4 lg:grid-cols-3">
+                      <article className="rounded-2xl border border-white/15 bg-white/[.06] p-5 sm:p-6"><h3 className="text-lg font-extrabold">Engine &amp; Mechanical Stress</h3><ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-white/80"><li>Higher engine backpressure</li><li>Higher engine exhaust temperature</li><li>Turbo &amp; exhaust valve failure risks</li><li>Lower thermal efficiency</li></ul></article>
+                      <article className="rounded-2xl border border-white/15 bg-white/[.06] p-5 sm:p-6"><h3 className="text-lg font-extrabold">Operational &amp; Maintenance Impact</h3><ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-white/80"><li>Higher diesel consumption &amp; lower lube oil life</li><li>Higher maintenance &amp; service dependence</li><li>Increased vulnerability from sensor dependence</li><li>Frequent alarms &amp; higher genset downtime</li><li>Genset unavailable for operation during RECD failure</li></ul></article>
+                      <article className="rounded-2xl border border-white/15 bg-white/[.06] p-5 sm:p-6"><h3 className="text-lg font-extrabold">Emission &amp; Environmental Limits</h3><ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-white/80"><li>Does not curtail Particulate Matter (PM) generation — only traps/burns it</li><li>Higher PM, SOx, and CO2 generation</li><li>Major PM disposal concern in non-regenerative RECD types</li></ul></article>
+                    </div>
                   </div>
                 </div>
               </section>

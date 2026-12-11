@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { CSSProperties, KeyboardEvent } from "react";
 import { ArrowRight, ArrowUpRight, Check, ChevronRight, Fuel, Gauge, X } from "lucide-react";
-import LOGO from "@/assets/aircompressor/logo.png";
+import LOGO from "@/assets/aircompressor/image.png";
 import IMG from "@/assets/img-162.jpg";
 import dualFuelImage from "@/assets/gg.jpeg";
 import recdImage from "@/assets/image.png";

@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Area, AreaChart, Bar, BarChart, CartesianGrid, Cell, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { Activity, Building2, Clock3, Fuel, IndianRupee, Leaf, MapPin, Pause, Power } from "lucide-react";
-import logoImage from "@/assets/aircompressor/logo.png";
+import logoImage from "@/assets/aircompressor/image.png";
 import indiaMapImage from "@/assets/Marine Propulsion/image.png";
 
 export const Route = createFileRoute("/impact")({

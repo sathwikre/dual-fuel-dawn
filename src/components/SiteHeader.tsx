@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
-import logoImage from "@/assets/aircompressor/logo.png";
+import logoImage from "@/assets/aircompressor/image.png";
 
 const navLinks = [
   ["Home", "/#home"],

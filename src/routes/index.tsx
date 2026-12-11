@@ -133,7 +133,7 @@ import {
   DialogDescription,
 } from "@/components/ui/dialog";
 
-import logoImage from "@/assets/aircompressor/logo.png";
+import logoImage from "@/assets/aircompressor/image.png";
 import founderImage from "@/assets/img-006.jpg";
 import schematicImage from "@/assets/duelfule.png";
 import primaryDualFuelKitImage from "@/assets/duel fuel.png";

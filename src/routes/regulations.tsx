@@ -80,6 +80,13 @@ export const STATE_REGULATIONS = [
     orderUrl: "/documents/regulations/Andhra Pradesh - andhara.pdf",
   },
   {
+    id: "assam",
+    state: "ASSAM",
+    description: "Sets out emission-control requirements for diesel generator sets, including cleaner operation and particulate-matter reduction measures.",
+    image: "https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=800&q=80",
+    orderUrl: "/documents/regulations/Assam Notification on Diesel Generator Control of Emissions.pdf",
+  },
+  {
     id: "goa",
     state: "GOA",
     description: "Requires RECD retrofitting or partial gas conversion for operational DG sets from 125 kVA to 1000 kVA.",
